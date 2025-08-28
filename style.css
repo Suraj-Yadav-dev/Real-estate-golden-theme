@@ -495,6 +495,8 @@ body {
 }
 
 
+
+
 .service-offer h1{
   font-size: 4.5rem;
   margin-top: 200px;
@@ -651,9 +653,9 @@ body {
 .service-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 32px;
+  gap: 12px;
   justify-content: center;
-  margin: 450px auto 0;
+  margin: 175px auto 0;
   max-width: 1300px;
 }
 
@@ -934,3 +936,59 @@ body {
     height: 45px;
   }
 }
+.animation-container {
+  position: absolute;
+  top: 35%;   /* slightly above center */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 180px;   /* adjust size */
+  height: 180px;
+  z-index: 5;     /* above circle but behind text */
+}
+
+#houseAnimation {
+  width: 100%;
+  height: 100%;
+}
+.real-estate-banner {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.real-estate-banner p {
+  margin: 0;
+  background: linear-gradient(90deg, #ffdd00, #ff6600); /* golden-orange gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.road-image {
+  display: flex;
+  justify-content: center;   /* centers horizontally */
+  align-items: center;       /* centers vertically */
+  margin-top: 20px;          /* spacing from text */
+}
+
+.road-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;       /* smooth corners */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25); /* optional */
+}
+.service-box {
+  background: #fff;              /* white background */
+  border-radius: 12px;           /* smooth corners */
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* subtle shadow for depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);   /* slight lift effect on hover */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+

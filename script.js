@@ -103,3 +103,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const footerYear = document.getElementById('footer-year');
   if (footerYear) footerYear.textContent = new Date().getFullYear();
 });
+
+// Load Lottie house animation
+document.addEventListener("DOMContentLoaded", function () {
+  lottie.loadAnimation({
+    container: document.getElementById("houseAnimation"), // container to load into
+    renderer: "svg",
+    loop: true,
+    autoplay: true,
+    path: "./assets/animation/house-animation.json" // path to your JSON file
+  });
+});
